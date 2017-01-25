@@ -1,10 +1,10 @@
 # Theory
 
+[detailed info](https://en.m.wikipedia.org/wiki/Fast_Fourier_transform)
 
 # Octave Code
 
 This code create sample data and plot the signal and its fft.
-FFT
 
 ```
 N=255;
@@ -23,7 +23,9 @@ plot(kor,X);
 
 **Output from octave**
 
+![](https://cloud.githubusercontent.com/assets/13440502/22308863/70d2aedc-e351-11e6-9b87-6cf39dec3709.png)
 
+![](https://cloud.githubusercontent.com/assets/13440502/22308869/766d3c5e-e351-11e6-9408-f63909479cdd.png)
 
 # Performance of implementation
 
