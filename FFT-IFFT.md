@@ -4,7 +4,7 @@
 
 ## Octave Code
 
-This code create sample data and plot the signal and its fft.
+This code create sample data and plot the signal and its fft. The octave code only needed for testing of function.
 
 ```
 N=255;
