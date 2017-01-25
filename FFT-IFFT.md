@@ -2,6 +2,18 @@
 
 [detailed info](https://en.m.wikipedia.org/wiki/Fast_Fourier_transform)
 
+## Performance of implementation
+
+### Arduino Nano
+* fft 16 points: 2 ms
+* fft 32 points: 6 ms
+* fft 64 points: 16 ms
+
+### Arduino Due
+* fft 64 points: 2 ms
+* fft 128 points: 6 ms
+* fft 256 points: 10 ms
+
 ## Octave Code
 
 This code create sample data and plot the signal and its fft. The octave code only needed for testing of function.
@@ -27,14 +39,4 @@ plot(kor,X);
 
 ![](https://cloud.githubusercontent.com/assets/13440502/22308869/766d3c5e-e351-11e6-9408-f63909479cdd.png)
 
-## Performance of implementation
 
-### Arduino Nano
-* fft 16 points: 2 ms
-* fft 32 points: 6 ms
-* fft 64 points: 16 ms
-
-### Arduino Due
-* fft 64 points: 2 ms
-* fft 128 points: 6 ms
-* fft 256 points: 10 ms
