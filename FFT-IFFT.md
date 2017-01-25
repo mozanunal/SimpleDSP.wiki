@@ -2,6 +2,20 @@
 
 [detailed info](https://en.m.wikipedia.org/wiki/Fast_Fourier_transform)
 
+## Arduino example
+FFT and IFFT functions require 2 arguments.
+data 
+data lenght
+Do not forget to add `#include "simpleDSP_fft.h"`
+
+
+```
+  FFT(data,DATA_LEN);
+  IFFT(data,DATA_LEN);
+  calcTime = millis()-startTime;
+  Serial.print("Total calculation time: ");
+  Serial.println(calcTime);
+```
 ## Performance of implementation
 
 ### Arduino Nano
