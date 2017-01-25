@@ -39,6 +39,7 @@ f2=3200;
 fo=10000;
 for i=1:1:N
 x(i)=1000*cos(2*pi*f1*i/fo)+1000*cos(2*pi*f2*i/fo);
+printf("%d/n",x(i));
 end
 plot(x);
 X=abs(fft(x));
