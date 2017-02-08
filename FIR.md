@@ -10,19 +10,28 @@ Do not forget to add `#include "simpleDSP_fir.h"`
 
 
 ```
- ardu code
+  init(&fir1, 46, coef);
+  Serial.print("Initiliaze finished");
+  
+
+  for(int i = 0; i<255; i++)
+  {
+    startTime = millis();
+    float a ;
+    a = filt(&fir1,input[i]); 
+    calcTime = millis()-startTime;
+    Serial.println("%f",a);
+    Serial.print("Total calculation time: ");
+    Serial.println(calcTime);
+  }
 ```
 ## Performance of implementation
 
 ### Arduino Nano
-* fft 16 points: 2 ms
-* 
-* 
+* fir filter 10 coeficients: 190 us
+* fir filter 23 coeficients: 453 us
+* fir filter 46 coeficients: 900 us
 
-### Arduino Due
-* fft 64 points: 2 ms
-* 
-* 
 
 ## Octave Code
 
