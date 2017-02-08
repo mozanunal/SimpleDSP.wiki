@@ -32,6 +32,7 @@ Do not forget to add `#include "simpleDSP_fir.h"`
 * fir filter 23 coeficients: 453 us
 * fir filter 46 coeficients: 900 us
 
+for 10 coeficients implementation max frequency 5khz
 
 ## Octave Code
 
